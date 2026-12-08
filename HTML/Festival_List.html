@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>세계축제목록페이지</title>
+<style>
+body, html {
+		background-color : #F6FFCC;
+		margin : 0;
+	      }
+header {
+	display: flex; 
+	justify-content : space-between;
+	align-items: center;
+	width: 100%;
+	height : 100%; 
+	padding: 10px 20px;
+	box-sizing: border-box;
+	background-color : #FFFFFF;
+	   }
+.logo {
+	flex : 1;
+	}
+.search { 
+	   display : flex;
+	   justify-content: flex-end;
+	  }
+.nav-links {
+	       flex : 1;
+	       display : flex;
+	       justify-content : flex-end;
+	       gap : 20px;
+	      }
+.nav-links a {
+		text-decoration : none;
+		font-weight : bold;
+	      }
+table {
+	width : 75%;
+	border: 1px solid black;
+	margin : 0 auto;
+	background-color : black;
+	}
+tr, td {
+	border:1px solid black;
+	font-size : 20px;	
+	padding : 10px;
+	text-align : center;
+	}
+th{ 
+    border: 1px solid black; 
+    padding : 10px;
+    }
+.Asia a {
+	text-decoration : none;
+	font-size : 20px;
+	}
+.Asia h3 {
+	     color : #FCB131;
+	    }
+.Asia th {
+	    background-color : #FCB131;
+	   }
+.Europe a {
+	       text-decoration : none;
+	       font-size : 20px;
+	      }
+.Europe h3 {
+		color : #0081C8;
+		}
+.Europe th {
+		background-color : #0081C8;
+	       }
+section {
+	   margin : 40px;
+	  }
+h1 { 
+     margin : 0;
+     }
+#K_BINFF:hover {
+	   font-size : 18px;
+	   text-shadow : 5px 5px 5px #F59E0B;
+	   }
+#J_SSF:hover {
+		  font-size : 18px;
+		  text-shadow : 5px 5px 5px #0284C7;
+		}
+#C_QIBF:hover {
+		  font-size : 18px;
+		  text-shadow : 5px 5px 5px #15803D;
+		}
+#S_LTF:hover {
+		  font-size : 17px;
+		  text-shadow : 5px 5px 5px #DC2626;
+		  }
+#I_AVF:hover {
+		  font-size : 18px;
+		  text-shadow : 5px 5px 5px #991B1B;
+		  }
+#F_MLF:hover {
+		  font-size : 18px;
+		  text-shadow : 5px 5px 5px #EAB308;
+		  }
+#K_GSCF:hover {
+		    font-size : 18px;
+		    text-shadow : 5px 5px 5px #660099;
+		    }
+.K_BINFF1 {
+	       background-color : #FBF6EC;
+	      }
+ .J_SSF1 {
+           background-color : #F0F9FF;
+          }
+.C_QIBF1{
+           background-color :  #F0FDF4;
+          }
+.S_LTF1{
+           background-color : #FFD0C8;
+          }
+.I_AVF1 {
+	   background-color :  #fff3d9;
+	  }
+.F_MLF1 {
+	   background-color : #FFFACD;
+            }
+.K_GSCF1 {
+	   background-color : #fbe1ff;
+            }
+footer {
+          font-size : 20px;
+	  margin: 0;
+	 }
+footer a{
+	   margin-left : 30px;
+	   margin-top: 0;
+	   margin-bottom : 0;
+	   text-decoration : none;
+	   }
+ </style>
+</head>
+<body>
+<header>
+	<div class = "logo">
+	<a href="index.html"> <img src="./JPG/logo1.jpg" height = "50"></a>
+	</div>
+	<div class="search">
+	<form action=" /search" method="get" class="search-from">
+	<input style="width : 320px; height : 30px ; border : 2px solid black;" id="search" type="text" name="festival" placeholder="축제를 입력하세요">		
+	</form>
+	</div>
+	<div class="nav-links">
+	<a href="Festival_List.html" style ="color:black; font-size : 20px;">축제 목록</a>
+	<a href="Festival_month.html" style ="color:black; font-size : 20px;">축제월별달력</a>
+	<a style= "color:black; font-size : 20px;" href="My.html">내 소개</a>
+	</div>
+</header>
+<hr style="margin : 0;">
+<section>
+<h1 style ="text-align:center;">[축제목록페이지]</h1>
+	<div class="Asia">
+	<table>
+	<caption style="font-size : 20px;"><h3>아시아축제</h3></caption>
+	<tr>
+		<th style="width : 25%;">축제이름</th>
+		<th style="width : 15%;">개최 국가</th>
+		<th style="width : 25%;">지역</th>
+		<th style="width : 35%;">개최시기</th>
+	</tr>
+	<tr>
+		<td class="K_BINFF1"><a id="K_BINFF" style="color : #F59E0B;" href="BINFF.html">부산불꽃축제</a></td>
+		<td class="K_BINFF1">대한민국</td>
+		<td class="K_BINFF1">부산광역시 광안리</td>
+		<td class="K_BINFF1">2026년11월7일(토)</td>
+	</tr>
+	<tr>
+		<td class="J_SSF1"><a id="J_SSF" style="color : #0284C7;" href="JSSF.html">삿포로 눈 축제</a></td>
+		<td class="J_SSF1">일본</td>
+		<td class="J_SSF1">홋카이도 삿포로시</td>
+		<td class="J_SSF1">2027년2월4일~11일</td>
+	</tr>
+	<tr>
+		<td class="C_QIBF1"><a id="C_QIBF" style="color : #15803D;"href="CQIBF.html">칭다오 국제 맥주 축제</a></td>
+		<td class="C_QIBF1">중국</td>
+		<td class="C_QIBF1">중국 칭다오시</td>
+		<td class="C_QIBF1">2026년 07월 15일 ~ 08월 15일 (30일간) </td>		
+	</tr>
+	<tr>
+		<td class="K_GSCF1"><a id="K_GSCF" style="color : #660099;" href="K_GSCF.html">경주 신라문화제</a></td>
+		<td class="K_GSCF1">대한민국</td>
+		<td class="K_GSCF1">경상북도 경주시</td>
+		<td class="K_GSCF1">매년 10월초(2026년10월9일 금요일 ~ 10월 11일 일요일까지 3일간)</td>
+	</tr>
+	</table>
+	</div>
+	<hr>
+	<div class="Europe">
+	<table>
+		<caption style="font-size : 20px;"><h3>유럽축제</h3></caption>
+	<tr>
+		<th style ="width : 25%;">축제이름</th>
+		<th style ="width : 15%;">개최 국가</th>
+		<th style ="width : 25%;">지역</th>
+		<th style ="width : 35%;">개최시기</th>
+	</tr>
+	<tr>
+		<td class="S_LTF1"><a id="S_LTF"style="color : #DC2626;" href="LaTomatina.html">스페인 토마토(토마티나)축제</a></td>
+		<td class="S_LTF1">스페인</td>
+		<td class="S_LTF1">스페인 발렌시아 부뇰</td>
+		<td class="S_LTF1">8월 마지막 수요일</td>
+	</tr>
+	<tr>
+		<td class="I_AVF1"><a id="I_AVF" style="color : #991B1B;" href="AdVF.html">베로나 오페라 페스티벌</a></td>
+		<td class="I_AVF1">이탈리아</td>
+		<td class="I_AVF1">이탈리아 베로나</td>
+		<td class="I_AVF1">2027년 6월 11일 ~9월11일</td>
+	</tr>
+	<tr>
+		<td class="F_MLF1"><a id="F_MLF" style="color : #EAB308;" href="MLF.html">망통 레몬 축제</a></td>
+		<td class="F_MLF1">프랑스</td>
+		<td class="F_MLF1">프랑스 망통</td>
+		<td class="F_MLF1">2027년 2월 13일~28일 </td>		
+	</tr>
+	</table>
+	</div>
+</section>
+<hr>
+<footer>
+<a style="color : black;" href="Festival_List.html">[축제 목록사이트]</a>
+<a style="color : black;" href="index.html">[메인으로]</a>
+</footer>
+</body>
+</html> 
+<!--#FAF1F0-->
+<!--참고 사이트 -->
+<!--https://codingeverybody.kr/html-table-%ED%83%9C%EA%B7%B8/-->
+<!--https://codingbroker.tistory.com/65-->
